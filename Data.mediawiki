@@ -22,3 +22,31 @@ QSO Record
     "v": "0.0"
   }
 }
+
+{| class="wikitable"
+|+QSO Fields
+!Field
+!Description
+!Source
+|-
+|qso
+|Fields that change for each QSO.
+|-
+|callSign
+|The callsign of the worked station.
+|rowspan="2"| Typed in by the operator.
+|-
+|exchange
+|Exchange class and section from of the worked station.
+|-
+|bandMode
+|Band & contest mode
+|Contest Pane in Entry tab
+|-
+|stamp
+|When the QSO logged.
+| rowspan="2"| Automatically generated.
+|-
+|uuid
+|Uniquely identifies the QSO in time and space. 
+|}
