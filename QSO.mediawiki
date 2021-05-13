@@ -41,7 +41,7 @@ QSO Record
 |-
 |bandMode
 |Band & contest mode
-|Contest Pane in Entry tab
+| Entry Tab: Station
 |-
 |stamp
 |When the QSO logged.
@@ -49,4 +49,27 @@ QSO Record
 |-
 |uuid
 |Uniquely identifies the QSO in time and space. 
+|-
+|qsoMetadata
+|Fields that stay same for many each QSOs
+|-
+|operator
+|CallSign of current operator
+| rowspan="3"|Entry Tab: Station
+|-
+|rig
+|Free-form test
+|-
+|ant
+|Free-form antenna
+|-
+|node
+|IP address:[[instances|instance]] where QSO originated.
+|rowspan="3"| Automatically generated
+|-
+|contestId
+|Contest id FD or WFD and callsign.
+|-
+|v
+|Version of FDClsute. major:minorr 
 |}
