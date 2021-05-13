@@ -6,3 +6,4 @@ Welcome to the fdcluster wiki!
 * [[Rig Connection]]
 * [[Configuration]]
 * [[Post Contest]]
+* [[ADIF Suport]]
