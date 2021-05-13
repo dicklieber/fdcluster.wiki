@@ -3,6 +3,8 @@ When a new QSO is entered at a node, A [JSON](https://www.json.org/json-en.html)
 * Appended to the local journal file.
 * Broadcast to all active nodes via IP Multicast.
 
+QSO is immutable e.i. it canno change. The uuid always refers to the exact same QSO.
+
 QSO Record
 
 {
@@ -11,7 +13,7 @@ QSO Record
     "bandMode": "80m PH",
     "exchange": "15F IL",
     "stamp": "2021-05-12T01:18:41.843561Z",
-    "uuid": "0284c650-df3e-4ded-8831-1cd50624b4ab"
+    "uuid": "skYMUSnYSgmjbZMpv3O2Ng"
   },
   "qsoMetadata": {
     "operator": "",
