@@ -1,6 +1,6 @@
 Welcome to the fdcluster wiki!
 
-* [[QSO|DSO Data]]
+* [[QSO|QSO Data]]
 * [[Synchronization|Sync]]
 * [[Installation & Setup]]
 * [[Rig Connection]]
