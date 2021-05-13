@@ -1,0 +1,24 @@
+## QSO flow
+When a new QSO is entered at a node, A [JSON](https://www.json.org/json-en.html) representation is created and:
+* Appended to the local journal file.
+* Broadcast to all active nodes via IP Multicast.
+
+QSO Record
+
+{
+  "qso": {
+    "callSign": "NA2OS",
+    "bandMode": "80m PH",
+    "exchange": "15F IL",
+    "stamp": "2021-05-12T01:18:41.843561Z",
+    "uuid": "0284c650-df3e-4ded-8831-1cd50624b4ab"
+  },
+  "qsoMetadata": {
+    "operator": "",
+    "rig": "",
+    "ant": "",
+    "node": "192.168.0.234:2",
+    "contestId": "FDWM9W",
+    "v": "0.0"
+  }
+}
